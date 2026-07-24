@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "destination": "goa",
+        "start_date": "2026-07-25",
+        "end_date": "2026-07-30",
+        "budget": "15000",
+        "transport": "Flight",
+        "status": "Planned",
+        "notes": "Faimly vacation"
+    }
+]
